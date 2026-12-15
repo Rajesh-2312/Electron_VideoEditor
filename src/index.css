@@ -1,0 +1,20 @@
+:root {
+  font-family: Inter, Segoe UI, system-ui, -apple-system, sans-serif;
+  color: #f1f3f5;
+  background: #15171a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --panel: #1b1d21;
+  --panel-2: #202329;
+  --line: #30343a;
+  --text: #f1f3f5;
+  --muted: #969ba5;
+  --accent: #8b5cf6;
+  --accent-2: #a78bfa;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+button, input, select { font: inherit; }
+button { color: inherit; }
